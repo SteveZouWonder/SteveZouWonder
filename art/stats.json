@@ -1,0 +1,17 @@
+{
+  "start": "2025-12-07",
+  "end": "2026-12-12",
+  "window": "year",
+  "cropped": false,
+  "firstActive": "2025-12-08",
+  "lastActive": "2026-12-09",
+  "total": 2385,
+  "max": 51,
+  "busiest": {
+    "date": "2025-12-29",
+    "count": 51
+  },
+  "activeDays": 218,
+  "longest": 11,
+  "current": 0
+}
