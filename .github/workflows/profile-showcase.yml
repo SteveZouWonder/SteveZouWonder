@@ -41,6 +41,7 @@ jobs:
           target: ${{ github.repository_owner }}
           label: contributions
           out-dir: dist/art
+          snake: daily # rotate the twelve snake looks, one per day
       - uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
